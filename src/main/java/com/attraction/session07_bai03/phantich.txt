@@ -1,0 +1,27 @@
+Phân tích vấn đề
+
+1. Input / Output
+
+Input
+- amount: số tiền giao dịch
+- toUser: tài khoản nhận tiền
+- otp: mã OTP người dùng nhập
+
+Output
+- Thành công:
+    - "Rút tiền thành công"
+    - "Chuyển khoản thành công"
+
+- Thất bại:
+    - OTP rỗng
+    - OTP null
+    - OTP sai
+
+2. Vấn đề hiện tại
+
+Logic kiểm tra OTP đang bị lặp lại ở nhiều method:
+
+```java
+if (!verifyOtp(otp)) {
+    return "Sai OTP";
+}
